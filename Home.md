@@ -1,6 +1,5 @@
 Welcome to the aca-proj wiki!
 
-Senior Project Proposal
 Department of Computer Science
 Calvin University
 
